@@ -16,7 +16,7 @@ import AppleAdsAttribution from '@vladikstyle/react-native-apple-ads-attribution
 import DeviceInfo from 'react-native-device-info';
 
 const AppNavigator = () => {
-  const [route, setRoute] = useState();
+  const [route, setRoute] = useState(false);
   //console.log('route===>', route);
   const [responseToPushPermition, setResponseToPushPermition] = useState(false);
   ////('Дозвіл на пуши прийнято? ===>', responseToPushPermition);
@@ -272,7 +272,7 @@ const AppNavigator = () => {
   OneSignal.Debug.setLogLevel(LogLevel.Verbose);
 
   // OneSignal ініціалізація
-  OneSignal.initialize('9d43ba21-4e0d-461b-aaec-1f09c9d5734b');
+  OneSignal.initialize('73d09027-cd3b-4340-a28d-200e33ef0f0a');
   //OneSignal.Debug.setLogLevel(OneSignal.LogLevel.Verbose);
 
   // Встановлюємо цей ID як OneSignal External ID
