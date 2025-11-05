@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "WhispersOfTheAppOceanSrc/WhispersOfTheAppOceanAssets/WhispersOfTheAppOceanFonts/CrimsonText-Bold.ttf",
+      "sha1": "4079be58c5ebc634879a096cc63ad82d858ed2c9"
+    },
+    {
+      "path": "WhispersOfTheAppOceanSrc/WhispersOfTheAppOceanAssets/WhispersOfTheAppOceanFonts/CrimsonText-Regular.ttf",
+      "sha1": "61b3f0d113dcf62c7619aff1bae3a6646286720b"
+    },
+    {
+      "path": "WhispersOfTheAppOceanSrc/WhispersOfTheAppOceanAssets/WhispersOfTheAppOceanFonts/CrimsonText-SemiBold.ttf",
+      "sha1": "12d88291e2b1d9db88e6039f08b71864887aa5ca"
+    },
+    {
+      "path": "WhispersOfTheAppOceanSrc/WhispersOfTheAppOceanAssets/WhispersOfTheAppOceanFonts/Montserrat-Regular.ttf",
+      "sha1": "1c8119b38eef1914a4fbd9f6cfdedf198445ab97"
+    },
+    {
+      "path": "WhispersOfTheAppOceanSrc/WhispersOfTheAppOceanAssets/WhispersOfTheAppOceanFonts/SFProText-Semibold.ttf",
+      "sha1": "9560ae412d73c7c9af72333db50464b4e597b0f9"
+    }
+  ]
+}
